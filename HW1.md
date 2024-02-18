@@ -12,6 +12,14 @@ Images, image buttons, and image map hot spots have appropriate, equivalent [alt
 
 Guideline 2.4 Provide ways to help users navigate, find content, and determine where they are.
 
+[1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG22/#contrast-minimum)
+
+Text and images of text have a contrast ratio of at least 4.5:1.
+
+[1.4.4 Resize text](https://www.w3.org/TR/WCAG22/#resize-text)
+
+The page is readable and functional when the page is zoomed to 200%. NOTE: [1.4.10 (below)](https://webaim.org/standards/wcag/checklist#sc1.4.10) introduces additional requirements for zoomed content.
+
 [2.4.4 Link Purpose (In Context)](https://www.w3.org/TR/WCAG22/#link-purpose-in-context)
 
 The purpose of each link (or image button or image map hotspot) can be determined from the link text alone, or from the link text and its context (e.g., surrounding text, list item, previous heading, or table headers).
