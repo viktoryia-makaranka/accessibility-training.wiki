@@ -1,6 +1,6 @@
 # NOT met success criteria
 
-###  Perceivable - Web content is made available to the senses - sight, hearing, and/or touch
+### Perceivable - Web content is made available to the senses - sight, hearing, and/or touch
 
 Guideline 1.1 Provide text alternatives for any non-text content
 
@@ -8,6 +8,15 @@ Guideline 1.1 Provide text alternatives for any non-text content
 
 Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
 
+### Operable - Interface forms, controls, and navigation are operable.
+
+Guideline 2.4 Provide ways to help users navigate, find content, and determine where they are.
+
+[2.4.4 Link Purpose (In Context)](https://www.w3.org/TR/WCAG22/#link-purpose-in-context)
+
+The purpose of each link (or image button or image map hotspot) can be determined from the link text alone, or from the link text and its context (e.g., surrounding text, list item, previous heading, or table headers).
+
+Links with the same text that go to different locations are readily distinguishable.
 
 # Work with Audit tools
 
