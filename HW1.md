@@ -8,9 +8,7 @@ Guideline 1.1 Provide text alternatives for any non-text content
 
 Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
 
-### Operable - Interface forms, controls, and navigation are operable.
-
-Guideline 2.4 Provide ways to help users navigate, find content, and determine where they are.
+Guideline 1.4 Make it easier for users to see and hear content including separating foreground from background.
 
 [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG22/#contrast-minimum)
 
@@ -21,6 +19,10 @@ Text and images of text have a contrast ratio of at least 4.5:1.
 [1.4.10 Reflow](https://www.w3.org/TR/WCAG22/#reflow)
 
 Page zoom is restricted. The viewport element on this page prevents users from zooming in or scaling text content.
+
+### Operable - Interface forms, controls, and navigation are operable.
+
+Guideline 2.4 Provide ways to help users navigate, find content, and determine where they are.
 
 [2.4.4 Link Purpose (In Context)](https://www.w3.org/TR/WCAG22/#link-purpose-in-context)
 
