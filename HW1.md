@@ -1,9 +1,12 @@
 NOT met success criteria
 
-Perceivable - Web content is made available to the senses - sight, hearing, and/or touch
-  Guideline 1.1 Provide text alternatives for any non-text content
-    [1.1.1 Non-text Content](https://www.w3.org/TR/WCAG22/#non-text-content)
-      Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
+1. Perceivable - Web content is made available to the senses - sight, hearing, and/or touch
+
+Guideline 1.1 Provide text alternatives for any non-text content
+
+[1.1.1 Non-text Content](https://www.w3.org/TR/WCAG22/#non-text-content)
+
+Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
 
 
 Work with Audit tools
