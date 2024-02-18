@@ -18,13 +18,28 @@ Text and images of text have a contrast ratio of at least 4.5:1.
 
 [1.4.4 Resize text](https://www.w3.org/TR/WCAG22/#resize-text)
 
-The page is readable and functional when the page is zoomed to 200%. NOTE: [1.4.10 (below)](https://webaim.org/standards/wcag/checklist#sc1.4.10) introduces additional requirements for zoomed content.
+[1.4.10 Reflow](https://www.w3.org/TR/WCAG22/#reflow)
+
+Page zoom is restricted. The viewport element on this page prevents users from zooming in or scaling text content.
 
 [2.4.4 Link Purpose (In Context)](https://www.w3.org/TR/WCAG22/#link-purpose-in-context)
 
 The purpose of each link (or image button or image map hotspot) can be determined from the link text alone, or from the link text and its context (e.g., surrounding text, list item, previous heading, or table headers).
 
 Links with the same text that go to different locations are readily distinguishable.
+
+### Robust - Content must be robust enough that it can be interpreted reliably by a wide variety of user agents, including assistive technologies.
+
+Guideline 4.1
+Maximize compatibility with current and future user agents, including assistive technologies.
+
+[4.1.1 Parsing (Obsolete and removed)](https://www.w3.org/TR/WCAG22/#parsing)
+
+Element IDs are not unique
+
+[4.1.2 Name, Role, Value](https://www.w3.org/TR/WCAG22/#name-role-value)
+
+Button missing a text alternative and role
 
 # Work with Audit tools
 
