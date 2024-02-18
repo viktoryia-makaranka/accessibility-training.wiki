@@ -63,6 +63,17 @@ Audit the [training.epam.com](https://training.epam.com/#!/Home?lang=en) page in
 
 ![Screenshot 2024-02-15 at 09 58 00](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/b6ed8d5b-d4a1-4dcb-9c00-be8a044bffa0)
 
+# Work with NVDA (Windows) or with VoiceOver (Mac)
 
+[1.4.5 Images of Text](https://www.w3.org/TR/WCAG22/#images-of-text)
 
+If the same visual presentation can be made using text alone, an image is not used to present that text.
+
+<img width="648" alt="image" src="https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/d5ee5e9a-dacd-4174-9c5d-36d7e505c856">
+
+[2.4.4 Link Purpose (In Context)](https://www.w3.org/TR/WCAG22/#link-purpose-in-context)
+
+The purpose of each link (or image button or image map hotspot) can be determined from the link text alone, or from the link text and its context (e.g., surrounding text, list item, previous heading, or table headers).
+
+<img width="1032" alt="image" src="https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/4499eab1-f667-435f-b06b-1ededbdf381d">
 
