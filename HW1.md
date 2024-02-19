@@ -36,6 +36,12 @@ The purpose of each link (or image button or image map hotspot) can be determine
 
 Links with the same text that go to different locations are readily distinguishable.
 
+Guideline 2.5 Make it easier for users to operate functionality through various inputs beyond keyboard.
+
+[2.5.3 Label in Name](https://www.w3.org/TR/WCAG22/#label-in-name)
+
+If an interface component (link, button, etc.) presents text (or images of text), the accessible name (label, alternative text, aria-label, etc.) for that component must include the visible text.
+
 ### Robust - Content must be robust enough that it can be interpreted reliably by a wide variety of user agents, including assistive technologies.
 
 Guideline 4.1
@@ -87,10 +93,9 @@ There are 2 H1 heading tags on the page
 
 ![Screenshot 2024-02-19 at 11 39 05](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/e158dcf4-18c0-422c-8f1c-ee8baaaa8f57)
 
-[1.1.1 Non-text Content](https://www.w3.org/TR/WCAG22/#non-text-content)
+[2.5.3 Label in Name](https://www.w3.org/TR/WCAG22/#label-in-name)
 
-Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
-No alternative text and role for the image button, also it can be just a text instead of an image
+If an interface component (link, button, etc.) presents text (or images of text), the accessible name (label, alternative text, aria-label, etc.) for that component must include the visible text.
 
 ![image](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/8f36145a-662f-490a-b1df-a82987bbc67e)
 
@@ -98,9 +103,16 @@ No alternative text and role for the image button, also it can be just a text in
 
 [Semantic markup](https://webaim.org/techniques/semanticstructure/) is appropriately used to designate headings, regions/landmarks, lists, emphasized or special text, etc.
 
-Nav Bar does not use <Nav /> tag
+Nav Bar does not use <nav /> tag
 
 ![image](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/4c0736e9-4aca-453d-b4fc-afa8a6a292ac)
+
+[2.4.4 Link Purpose (In Context)](https://www.w3.org/TR/WCAG22/#link-purpose-in-context)
+
+Links with the same text that go to different locations are readily distinguishable.
+
+![image](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/e8b30d39-dea7-418b-8f57-9078c48c8a02)
+
 
 
 
