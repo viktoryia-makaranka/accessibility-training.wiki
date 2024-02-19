@@ -8,6 +8,12 @@ Guideline 1.1 Provide text alternatives for any non-text content
 
 Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
 
+Guideline 1.3 Create content that can be presented in different ways (for example simpler layout) without losing information or structure.
+
+[1.3.1 Info and Relationships](https://www.w3.org/TR/WCAG22/#info-and-relationships)
+
+[Semantic markup](https://webaim.org/techniques/semanticstructure/) is appropriately used to designate headings, regions/landmarks, lists, emphasized or special text, etc.
+
 Guideline 1.4 Make it easier for users to see and hear content including separating foreground from background.
 
 [1.4.3 Contrast (Minimum)](https://www.w3.org/TR/WCAG22/#contrast-minimum)
