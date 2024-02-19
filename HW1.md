@@ -77,3 +77,25 @@ The purpose of each link (or image button or image map hotspot) can be determine
 
 <img width="1032" alt="image" src="https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/4499eab1-f667-435f-b06b-1ededbdf381d">
 
+There are 2 H1 heading tags on the page
+
+![Screenshot 2024-02-19 at 11 39 05](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/e158dcf4-18c0-422c-8f1c-ee8baaaa8f57)
+
+[1.1.1 Non-text Content](https://www.w3.org/TR/WCAG22/#non-text-content)
+
+Images, image buttons, and image map hot spots have appropriate, equivalent [alternative text](https://webaim.org/techniques/alttext/).
+No alternative text and role for the image button, also it can be just a text instead of an image
+
+![image](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/8f36145a-662f-490a-b1df-a82987bbc67e)
+
+[1.3.1 Info and Relationships](https://www.w3.org/TR/WCAG22/#info-and-relationships)
+
+[Semantic markup](https://webaim.org/techniques/semanticstructure/) is appropriately used to designate headings, regions/landmarks, lists, emphasized or special text, etc.
+
+Nav Bar does not use <Nav /> tag
+
+![image](https://github.com/viktoryia-makaranka/accessibility-training/assets/29141293/4c0736e9-4aca-453d-b4fc-afa8a6a292ac)
+
+
+
+
